@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071425">
+  <meta name="description" content="梁文锋赛博角色升级界面——滑动变祖器。">
+  <title>滑动变祖器｜梁文锋角色终端</title>
+  <link rel="icon" href="assets/deepseek.ico">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="滑动变祖器首页">
+        <span class="brand-mark"><img src="assets/deepseek.ico" alt=""></span>
+        <span class="brand-copy"><b>滑动变祖器</b><small>LIANG ASCENSION TERMINAL</small></span>
+      </a>
+
+      <div class="profile-rail" aria-label="角色阶段预览">
+        <span class="rail-key">Q</span>
+        <button class="profile-dot is-active" data-jump="10" title="小难梁">难</button>
+        <button class="profile-dot" data-jump="30" title="牢梁">牢</button>
+        <button class="profile-dot" data-jump="45" title="梁子">子</button>
+        <button class="profile-dot" data-jump="55" title="梁圣">圣</button>
+        <button class="profile-dot" data-jump="65" title="梁神">神</button>
+        <button class="profile-dot" data-jump="75" title="梁祖">祖</button>
+        <button class="profile-dot" data-jump="90" title="顶梁柱">柱</button>
+        <span class="rail-key">E</span>
+      </div>
+
+      <div class="system-state"><i></i><span>算力在线</span><b>99.9%</b></div>
+    </header>
+
+    <main class="main-grid">
+      <nav class="side-nav" aria-label="角色功能">
+        <button class="side-item is-active"><span>◇</span>属性</button>
+        <button class="side-item"><span>◆</span>模型</button>
+        <button class="side-item"><span>◈</span>权重</button>
+        <button class="side-item"><span>⬡</span>记忆</button>
+        <button class="side-item"><span>✦</span>资料<i>1</i></button>
+        <div class="side-line"></div>
+        <div class="side-hint"><kbd>W</kbd><kbd>S</kbd></div>
+      </nav>
+
+      <section class="character-stage" aria-label="角色立绘">
+        <div class="stage-grid" aria-hidden="true"></div>
+        <div class="orbit orbit-one" aria-hidden="true"></div>
+        <div class="orbit orbit-two" aria-hidden="true"></div>
+        <div class="stage-glow" aria-hidden="true"></div>
+        <p class="stage-code">DSK // LWF-1985 // NEURAL ASCENSION</p>
+        <img class="character-art" src="assets/liang-anime.png" alt="以梁文锋照片为参考生成的二次元男性角色立绘">
+        <div class="stage-base" aria-hidden="true"><span></span><span></span></div>
+        <div class="scan-label"><i></i> IDENTITY · SYNTHETIC PORTRAIT</div>
+      </section>
+
+      <section class="stats-panel" aria-live="polite">
+        <div class="panel-kicker"><span>UR</span> 深度求索 / 智械核心</div>
+        <div class="name-row">
+          <div>
+            <h1 id="characterName">顶梁柱</h1>
+            <div class="rarity" aria-label="五星">★★★★★</div>
+          </div>
+          <div class="rank-badge"><small>RANK</small><strong id="rankLabel">S+</strong></div>
+        </div>
+
+        <div class="level-line">
+          <span>等级</span>
+          <strong><b id="levelValue">90</b><em>/ 90</em></strong>
+        </div>
+        <div class="xp-track"><span id="xpFill"></span><i id="xpPulse"></i></div>
+
+        <div class="stat-list">
+          <div class="stat-row"><span><i>♡</i>生命值上限</span><strong id="statHp">15,307</strong></div>
+          <div class="stat-row"><span><i>⌁</i>基础攻击力</span><strong id="statAtk">244</strong></div>
+          <div class="stat-row"><span><i>⬡</i>基础防御力</span><strong id="statDef">696</strong></div>
+          <div class="stat-row"><span><i>◎</i>元素精通</span><strong id="statEm">0</strong></div>
+          <div class="stat-row accent"><span><i>✣</i>暴击率加成</span><strong id="statCrit">19.2%</strong></div>
+        </div>
+
+        <div class="slider-block">
+          <div class="slider-heading">
+            <label for="levelSlider">满级回溯协议</label>
+            <span>拖动滑杆，重写称号</span>
+          </div>
+          <input id="levelSlider" type="range" min="1" max="90" value="90" step="1" aria-describedby="levelHint">
+          <div class="range-labels"><span>Lv.1</span><span>20</span><span>40</span><span>60</span><span>80</span><span>Lv.90</span></div>
+          <p id="levelHint">当前称号阶段：<b id="tierRange">81–90 · 顶梁柱</b></p>
+        </div>
+
+        <button class="ascend-button" id="ascendButton" type="button">
+          <span class="button-icon">↯</span>
+          <span><small>BREAKTHROUGH COMPLETE</small><b>已抵达顶层算力</b></span>
+          <i>MAX</i>
+        </button>
+      </section>
+
+      <section class="bio-card">
+        <div class="bio-title"><span>人物资料</span><small>ARCHIVE / 001</small></div>
+        <p><strong>梁文锋</strong>（1985年—），广东吴川人，中国工程师、企业家，对冲基金幻方量化的联合创始人，人工智能公司深度求索（DeepSeek）的创始人兼首席执行官。</p>
+        <div class="tags"><span># 工程师</span><span># 企业家</span><span># AI</span><span># 量化</span></div>
+      </section>
+
+      <section class="materials-card">
+        <div class="materials-heading">
+          <div><span>突破材料</span><small id="materialLevel">等级：Lv.80 → Lv.90</small></div>
+          <span class="verified">DEEPSEEK CORE · VERIFIED</span>
+        </div>
+        <div class="materials-list">
+          <div class="material-item"><span class="material-icon tier-a"><img src="assets/deepseek.ico" alt="DeepSeek 图标"></span><b id="matA">×6</b><small>深思回路</small></div>
+          <div class="material-item"><span class="material-icon tier-b"><img src="assets/deepseek.ico" alt="DeepSeek 图标"></span><b id="matB">×46</b><small>量化晶核</small></div>
+          <div class="material-item"><span class="material-icon tier-c"><img src="assets/deepseek.ico" alt="DeepSeek 图标"></span><b id="matC">×168</b><small>算力之心</small></div>
+          <div class="material-item mora"><span class="material-icon">⟐</span><b id="moraValue">×420,000</b><small>训练预算</small></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-bar">
+      <span><kbd>◉</kbd> 拖动升级</span>
+      <span class="fan-note">同人娱乐页面 · 人物图像为 AI 二次元化创作</span>
+      <span>UID: DEEPSEEK-1985</span>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

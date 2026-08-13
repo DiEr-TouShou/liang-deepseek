@@ -1,0 +1,11 @@
+# Local source/reference images (not used by the published site)
+20251231180954630001.jpg
+Screenshot_20260813_204255.png
+
+# Local/editor noise
+.DS_Store
+Thumbs.db
+*.log
+
+# Superseded character artwork kept only as a local backup
+assets/liang-anime-v1.png
